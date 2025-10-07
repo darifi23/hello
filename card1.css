@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.picture {
+  height: 240px;
+  width: 480px;
+}
+.icon {
+  height: 50px;
+  width: 50px;
+  border-radius: 50px;
+  border: 5px;
+}
+.order {
+  color: blue;
+  align-items: center;
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+}
+section {
+  text-align: center;
+  justify-content: center;
+}
+.card {
+  justify-content: center;
+  display: flex;
+  text-decoration: none;
+  width: 480px;
+  justify-content: space-between;
+}
+.procced {
+  text-align: center;
+}
+.cancel {
+  display: flex;
+  justify-content: center;
+}
+.paragraph {
+  text-align: center;
+  display: block;
+  align-items: center;
+}

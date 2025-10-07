@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style3.css" />
+  </head>
+  <body>
+    <div class="formulaire">
+      <h1>Contact Us</h1>
+      <div class="info">
+        <div class="fName">
+          <label for="fname">First Name *</label>
+          <input type="text" name="fname" id="fname" />
+        </div>
+        <div class="lName">
+          <label for="lname">Last Name *</label>
+          <input type="text" name="lname" id="lname" />
+        </div>
+      </div>
+      <!-- <br> -->
+      <div class="eMail">
+        <label for="email">Email Address *</label>
+        <input type="text" name="email" id="email" />
+      </div>
+      <label style="margin: 20px;" for="">Query Type * </label> 
+      <div class="type">
+        <div class="generaL">
+          <input type="radio" id="general" name="general" value="General Enquiry" checked/>
+          <label for="general">General Enquiry</label>
+        </div>
+        <div class="supporT">
+          <input type="radio" id="support" name="support" value="Support Request" checked/>
+          <label for="support">Support Request</label>
+        </div>
+      </div>
+      <div class="message">
+        <label for="message"> Message *</label>
+        <input style="height: 100px;" type="textarea" name="message" id="message" />
+      </div>
+      <div class="check">
+        <input type="checkbox" id="signature" name="signature" />
+        <label for="signature">
+          I consent to being contacted by the team *</label
+        >
+      </div>
+      <div  class="btn">
+      <button class="sub">Submit</button>
+      </div>
+    </div>
+  </body>
+</html>

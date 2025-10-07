@@ -1,0 +1,88 @@
+body {
+  background-color: rgb(93, 238, 214);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+.contonair {
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  color: #1f23ff;
+  font-size: xx-large;
+}
+.logo span {
+  color: white;
+  font-size: xx-large;
+}
+.menu {
+  display: flex;
+  gap: 40px;
+  text-decoration: none;
+}
+.menu :hover {
+  color: white;
+}
+header {
+  padding: 10px 60px 40px 60px;
+}
+.content1 {
+  /* display: flex; */
+  flex-direction: row;
+  /* margin: 0px;
+  padding: 0px; */
+}
+h1 {
+  color: blue;
+}
+h1 span {
+  color: white;
+}
+/* .content1 span {
+    color: white;
+} */
+h4 {
+  font-size: large;
+}
+.paragraph1 {
+  text-align: left;
+  width: 500px;
+}
+.btn1 {
+  background-color: bisque;
+  height: 50px;
+  width: 150px;
+  border-radius: 20px;
+}
+.btn1:hover {
+  color: white;
+}
+.btn2 {
+  background-color: bisque;
+  height: 50px;
+  width: 150px;
+  border-radius: 20px;
+}
+.btn2:hover {
+  color: white;
+}
+.content2 {
+  border: 1px solid goldenrod;
+  border-radius: 20px;
+  text-align: center;
+  background-color: rgb(194, 152, 233);
+}
+.content2 img {
+  border-radius: 30px;
+  height: 300px;
+  width: 300px;
+  padding: 10px;
+}
+h5 {
+  margin: 1px;
+}
+.paragraph2 {
+  margin: 10px;
+}
